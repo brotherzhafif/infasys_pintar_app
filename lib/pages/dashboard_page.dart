@@ -128,7 +128,11 @@ class _DashboardPageState extends State<DashboardPage> {
           ),
         ],
       ),
-      body: _tabIndex == 0 ? _buildDataTab() : _buildControlTab(),
+      body: SafeArea(
+        top: false,
+        bottom: false,
+        child: _tabIndex == 0 ? _buildDataTab() : _buildControlTab(),
+      ),
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: Colors.white,
         selectedItemColor: primaryColor,
